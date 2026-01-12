@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "second";
+}
+
+*::selection {
+    background: #000;
+    color: aliceblue;
+}
+
+@font-face {
+    font-family: "main";
+    src: url(./HelveticaNowText-Regular.ttf);
+}
+
+@font-face {
+    font-family: "second";
+    src: url(./Futura-Bold.ttf);
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+}
+
+.page1 {
+    min-height: 100vh;
+    position: relative;
+    width: 100%;
+    padding: 0 1vw;
+    padding-top: 20vw;
+
+}
+
+.page1 h1 {
+    font-size: 15.8vw;
+    text-transform: uppercase;
+    line-height: 14vw;
+    letter-spacing: -8px;
+}
+
+.vedio-container {
+    height: 100vh;
+    width: 100%;
+
+    margin-top: 1vw;
+    position: relative;
+    border-radius: .6rem;
+}
+
+.vedio-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: .6rem;
+}
+
+.vedio-container .play {
+    position: fixed;
+    padding: 3vw 2vw;
+    font-size: 1.5vw;
+    border-radius: 50%;
+    background-color: black;
+    color: aliceblue;
+    text-transform: uppercase;
+    opacity: 0;
+    scale: 0;
+}
+
+.page2 {
+    min-height: 100vh;
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    padding: 3vw 1vw;
+    justify-content: space-between;
+    position: relative;
+}
+
+.page2 .elem {
+    height: 100%;
+    width: 30%;
+    overflow: hidden;
+}
+
+.page2 .elem img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    scale: 1.1;
+}
+
+.page3 {
+    height: 100vh;
+    position: relative;
+    width: 100%;
+    padding: 3vw 1vw;
+    background: #000;
+}
+
+@media (max-width:600px) {
+    .page1 {
+        min-height: 60vh;
+        padding: 0 1.5vw;
+        padding-top: 25vw;
+         
+    }
+
+    .page1 h1 {
+        font-size: 16vw;
+        line-height: 14vw;
+        letter-spacing: -3px;
+    }
+    .vedio-container {
+    height: 25vh;
+    width: 100%;
+
+    margin-top: 3vw;
+    position: relative;
+    border-radius: .6rem;
+}
+.vedio-container .play {
+    position: absolute;
+    padding: 9.5vw 7.5vw;
+    font-size: 4.5vw;
+    opacity: 1;
+    scale: 1;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% ,-50%);
+}
+.page2 {
+    min-height: 100vh;
+    width: 100%;
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+    padding: 5vw 3vw;
+    justify-content: space-between;
+    position: relative;
+}
+
+.page2 .elem {
+    height: 70vh;
+    width: 100%;
+    overflow: hidden;
+    margin-bottom: 3vw;
+
+}
+}
